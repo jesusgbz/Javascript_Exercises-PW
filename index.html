@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicios JS - Jesús Alfonso González Baltazar</title>
+    <style>
+        /* Reseteo y fuente estilo consola/gamer */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Consolas', 'Courier New', monospace;
+        }
+
+        body {
+            background-color: #050505;
+            background-image: 
+                linear-gradient(rgba(0, 255, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 30px 30px;
+            color: #e0e0e0;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        /* Contenedor principal estilo terminal */
+        .terminal-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: rgba(10, 10, 10, 0.9);
+            border: 2px solid #0ff; /* Borde Cyan Neón */
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+            padding: 40px;
+        }
+
+        /* Logo de la UPMP */
+        .logo-universidad {
+            width: 120px;
+            margin-bottom: 20px;
+            /* Filtro para que resalte en fondo oscuro si el logo es oscuro */
+            filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.5));
+        }
+
+        /* Títulos Neón */
+        h1 {
+            color: #f0f; /* Magenta Neón */
+            text-shadow: 0 0 10px rgba(255, 0, 255, 0.7);
+            margin-bottom: 10px;
+            font-size: 2.2rem;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            color: #0ff; /* Cyan Neón */
+            text-shadow: 0 0 8px rgba(0, 255, 255, 0.7);
+            margin-bottom: 5px;
+        }
+
+        h3 {
+            color: #fff;
+            margin-bottom: 20px;
+            font-weight: 300;
+        }
+
+        .datos-alumno {
+            background: rgba(255, 0, 255, 0.1);
+            border-left: 4px solid #f0f;
+            padding: 15px;
+            margin: 20px auto;
+            max-width: 500px;
+            text-align: left;
+        }
+
+        .datos-alumno h4 {
+            color: #e0e0e0;
+            margin: 5px 0;
+        }
+
+        /* Alerta de Consola */
+        .alerta-consola {
+            display: inline-block;
+            background: rgba(57, 255, 20, 0.1);
+            border: 1px solid #39ff14; /* Verde Neón */
+            color: #39ff14;
+            padding: 15px 30px;
+            border-radius: 5px;
+            margin: 30px 0;
+            font-size: 1.1rem;
+            text-shadow: 0 0 5px rgba(57, 255, 20, 0.5);
+            box-shadow: 0 0 10px rgba(57, 255, 20, 0.2);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 10px rgba(57, 255, 20, 0.2); }
+            50% { box-shadow: 0 0 20px rgba(57, 255, 20, 0.6); }
+            100% { box-shadow: 0 0 10px rgba(57, 255, 20, 0.2); }
+        }
+
+        /* Cuadrícula de Ejercicios */
+        .grid-ejercicios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 30px;
+            text-align: left;
+        }
+
+        .ejercicio-card {
+            background: #111;
+            border: 1px solid #333;
+            padding: 15px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .ejercicio-card:hover {
+            border-color: #0ff;
+            box-shadow: 0 0 10px rgba(0, 255, 255, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .ej-numero {
+            color: #f0f;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+
+        .ej-titulo {
+            color: #0ff;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="terminal-container">
+        
+        <img src="img/logo-upmp.png" alt="Logo UPMP" class="logo-universidad">
+
+        <h1>Bienvenido, profesor Héctor Alan.</h1>
+        <h2>Programación Web - UPMP</h2>
+        <h3>U1 | Tarea 3: Ejercicios en JavaScript</h3>
+        
+        <div class="datos-alumno">
+            <h4>> Alumno: Jesús Alfonso González Baltazar</h4>
+            <h4>> Grupo: 7 "A"</h4>
+            <h4>> Carrera: Ing. Sistemas Computacionales</h4>
+        </div>
+
+        <div class="alerta-consola">
+            [!] Abra la consola (F12 o Clic derecho -> Inspeccionar -> Console) para ver la ejecución de los algoritmos.
+        </div>
+
+        <h2 style="margin-top: 20px; font-size: 1.5rem; color: #fff;">Lista de Algoritmos Cargados:</h2>
+        
+        <div class="grid-ejercicios">
+            <div class="ejercicio-card"><span class="ej-numero">01.</span> <span class="ej-titulo">contrasenaValida</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">02.</span> <span class="ej-titulo">calcularImpuestos</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">03.</span> <span class="ej-titulo">bmi</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">04.</span> <span class="ej-titulo">imprimirArreglo</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">05.</span> <span class="ej-titulo">likes</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">06.</span> <span class="ej-titulo">fizzBuzz</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">07.</span> <span class="ej-titulo">contarRango</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">08.</span> <span class="ej-titulo">sumarRango</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">09.</span> <span class="ej-titulo">numeroDeAes</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">10.</span> <span class="ej-titulo">numeroDeCaracteres</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">11.</span> <span class="ej-titulo">sumarArreglo</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">12.</span> <span class="ej-titulo">multiplicarArreglo</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">13.</span> <span class="ej-titulo">removerCeros</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">14.</span> <span class="ej-titulo">sumarArreglo (rango)</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">15.</span> <span class="ej-titulo">transcribir (ADN a ARN)</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">16.</span> <span class="ej-titulo">capitalizar</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">17.</span> <span class="ej-titulo">capitalizarTodas</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">18.</span> <span class="ej-titulo">max</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">19.</span> <span class="ej-titulo">min</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">20.</span> <span class="ej-titulo">password</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">21.</span> <span class="ej-titulo">pares</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">22.</span> <span class="ej-titulo">posiciones</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">23.</span> <span class="ej-titulo">duplicar</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">24.</span> <span class="ej-titulo">empiezanConA</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">25.</span> <span class="ej-titulo">terminanConS</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">26.</span> <span class="ej-titulo">imprimirMatriz</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">27.</span> <span class="ej-titulo">numerosAPalabras</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">28.</span> <span class="ej-titulo">palabrasANumeros</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">29.</span> <span class="ej-titulo">numAsteriscos</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">30.</span> <span class="ej-titulo">numAsteriscosMatriz</span></div>
+            <div class="ejercicio-card"><span class="ej-numero">31.</span> <span class="ej-titulo">distancia</span></div>
+        </div>
+
+    </div>
+
+    <script src="ejercicios/ej_1.js"></script>
+    <script src="ejercicios/ej_2.js"></script>
+    <script src="ejercicios/ej_3.js"></script>
+    <script src="ejercicios/ej_4.js"></script>
+    <script src="ejercicios/ej_5.js"></script>
+    <script src="ejercicios/ej_6.js"></script>
+    <script src="ejercicios/ej_7.js"></script>
+    <script src="ejercicios/ej_8.js"></script>
+    <script src="ejercicios/ej_9.js"></script>
+    <script src="ejercicios/ej_10.js"></script>
+    <script src="ejercicios/ej_11.js"></script>
+    <script src="ejercicios/ej_12.js"></script>
+    <script src="ejercicios/ej_13.js"></script>
+    <script src="ejercicios/ej_14.js"></script>
+    <script src="ejercicios/ej_15.js"></script>
+    <script src="ejercicios/ej_16.js"></script>
+    <script src="ejercicios/ej_17.js"></script>
+    <script src="ejercicios/ej_18.js"></script>
+    <script src="ejercicios/ej_19.js"></script>
+    <script src="ejercicios/ej_20.js"></script>
+    <script src="ejercicios/ej_21.js"></script>
+    <script src="ejercicios/ej_22.js"></script>
+    <script src="ejercicios/ej_23.js"></script>
+    <script src="ejercicios/ej_24.js"></script>
+    <script src="ejercicios/ej_25.js"></script>
+    <script src="ejercicios/ej_26.js"></script>
+    <script src="ejercicios/ej_27.js"></script>
+    <script src="ejercicios/ej_28.js"></script>
+    <script src="ejercicios/ej_29.js"></script>
+    <script src="ejercicios/ej_30.js"></script>
+    <script src="ejercicios/ej_31.js"></script>
+</body>
+</html>
